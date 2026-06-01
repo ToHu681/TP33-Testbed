@@ -1,0 +1,6 @@
+Name: 07p0hivrhun1001.dlp.devopslab.tech
+IP address: 10.1.3.131
+Description: VM Hungenbach
+Prefix: 10.1.3.128/26
+CPU: 64
+Memory (in MB): 131072
